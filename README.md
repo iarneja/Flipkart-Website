@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flipkart - MERN
 Full-Stack Flipkart with Admin Dashboard & Paytm Payment Gateway.
 
@@ -92,3 +93,7 @@ Feel free to reach me through the below handles if you'd like to contact me.
 
 [![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jigar-sablee)
 [![instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jigarsable.dev)
+=======
+# Flipkart-Website
+Mern website 
+>>>>>>> 2a973871d524ad2875ff79c30d9969eb5d55b764
